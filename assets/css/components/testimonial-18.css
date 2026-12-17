@@ -1,0 +1,221 @@
+.testimonial-18.section-wrapper {
+    padding: 80px 0;
+    background: var(--light, #f8fafc);
+}
+
+.testimonial-18.section-wrapper * {
+    font-family: "Poppins", sans-serif;
+}
+
+.testimonial-18-header {
+    max-width: 750px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.testimonial-18-badge {
+    display: inline-block;
+    color: var(--primary, #2563eb);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.testimonial-18-title {
+    margin: 15px 0;
+    color: var(--text, #0f172a);
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.testimonial-18-subtitle {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.testimonial-18-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.testimonial-18-profiles {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 120px;
+}
+
+.testimonial-18-profile {
+    width: 120px;
+    height: 95px;
+    overflow: hidden;
+    border: 3px solid transparent;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all .35s ease;
+}
+
+.testimonial-18-profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.testimonial-18-profile.active {
+    border-color: var(--primary, #2563eb);
+    transform: scale(1.03);
+}
+
+.testimonial-18-profile:hover img {
+    transform: scale(1.08);
+}
+
+.testimonial-18-content-wrapper {
+    position: relative;
+    flex: 1;
+    min-height: 420px;
+    padding: 60px;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, .08);
+}
+
+.testimonial-18-bg-quote {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: #edf2f7;
+    font-size: 180px;
+    line-height: 1;
+}
+
+.testimonial-18-content {
+    position: relative;
+    z-index: 2;
+    display: none;
+}
+
+.testimonial-18-content.active {
+    display: block;
+    animation: testimonial18Fade .5s ease;
+}
+
+@keyframes testimonial18Fade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.testimonial-18-review {
+    max-width: 900px;
+    margin-bottom: 25px;
+    color: var(--text, #0f172a);
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.testimonial-18-description {
+    max-width: 750px;
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.testimonial-18-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px dashed var(--border, #cbd5e1);
+}
+
+.testimonial-18-name {
+    margin: 0;
+    color: var(--text, #0f172a);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.testimonial-18-role {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.testimonial-18-stars {
+    color: var(--accent, #f59e0b);
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+@media(max-width:991px) {
+
+    .testimonial-18.section-wrapper {
+        padding: 70px 0;
+    }
+
+    .testimonial-18-wrapper {
+        flex-direction: column;
+    }
+
+    .testimonial-18-profiles {
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .testimonial-18-title {
+        font-size: 36px;
+    }
+
+    .testimonial-18-review {
+        font-size: 30px;
+    }
+
+    .testimonial-18-content-wrapper {
+        padding: 35px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .testimonial-18.section-wrapper {
+        padding: 60px 0;
+    }
+
+    .testimonial-18-title {
+        font-size: 30px;
+    }
+
+    .testimonial-18-review {
+        font-size: 24px;
+    }
+
+    .testimonial-18-description {
+        font-size: 15px;
+    }
+
+    .testimonial-18-footer {
+        display: block;
+    }
+
+    .testimonial-18-stars {
+        margin-top: 15px;
+    }
+
+}
