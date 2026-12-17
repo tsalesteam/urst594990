@@ -1,0 +1,482 @@
+<header class="header-57" id="page-header">
+<div class="header-holder">
+<div class="container">
+<div class="row">
+<div class="col-xs-6 col-sm-3">
+<div class="logo">
+<a href="index.html">
+<img alt="Logo" class="default-logo site-logo-img" src="assets/images/header-57-logo.png?v=1797505878"/>
+<div class="generated-logo text-logo" style="display:none;"></div>
+</a>
+</div>
+</div>
+<div class="col-xs-6 col-sm-9 static-block">
+<nav class="navbar navbar-default justify-end" id="nav">
+<div class="navbar-header">
+<button aria-controls="dynamic-header" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggle collapsed header-57-toggle" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="collapse navbar-collapse" id="dynamic-header"><ul class="nav navbar-nav navbar-right main-navigation text-uppercase font-lato"><li><a href="index.html">Home</a></li><li><a href="About_Us.html">About Us</a></li><li><a href="Services.html">Services</a></li><li><a href="Pricing.html">Pricing</a></li><li><a href="Contact_Us.html">Contact Us</a></li></ul></div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</header>
+<section class="section-wrapper header-57-section main-header-section">
+<div class="hero-bg" style='background-image: url("assets/images/header-57-slider-1.jpg"); translate: none; rotate: none; scale: none; transform: translate(0px);?v=1797505878'>
+<div class="hero-overlay"></div>
+<div class="container">
+<div class="hero-content" style="translate: none; rotate: none; scale: none; transform: translate(0px);">
+<div class="hero-circle"></div>
+<span class="hero-badge" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, -9.179px, 0px); opacity: 1;">
+
+                    HOLISTIC WELLNESS
+
+                </span>
+<h1 class="hero-title" style="translate: none; rotate: none; scale: none; transform: translate(0px); opacity: 1;">
+
+                    Breathe.<br/>
+
+                    Stretch.<br/>
+
+                    Transform.
+
+                </h1>
+<p class="hero-description" style="translate: none; rotate: none; scale: none; transform: translate(0px); opacity: 1;">
+
+                    Reconnect with yourself through peaceful yoga,
+
+                    mindful meditation and wellness experiences
+
+                    surrounded by calmness.
+
+                </p><a class="hero-btn" href="#" style="translate: none; rotate: none; scale: none; transform: translate(0px); opacity: 1;">
+
+                    Join Today's Session
+
+                    <span>→</span>
+</a></div></div>
+<div class="hero-info-bar" style="translate: none; rotate: none; scale: none; transform: translate(0px);">
+<div class="hero-info-box" style="translate: none; rotate: none; scale: none; transform: translate(0px, 40px); opacity: 0;">
+<div class="hero-icon">🧘</div>
+<div>
+<h4>250+</h4>
+<p>Happy Members</p>
+</div>
+</div><div class="hero-info-box" style="translate: none; rotate: none; scale: none; transform: translate(0px, 40px); opacity: 0;">
+<div class="hero-icon">🌿</div>
+<div>
+<h4>15+</h4>
+<p>Certified Trainers</p>
+</div>
+</div><div class="hero-info-box" style="translate: none; rotate: none; scale: none; transform: translate(0px, 40px); opacity: 0;">
+<div class="hero-icon">☀️</div>
+<div>
+<h4>Daily</h4>
+<p>Morning Sessions</p>
+</div>
+</div></div></div></section>
+<section class="header-breadcrumb-section" style="background-image:url('assets/images/header-57-breadcrumb-section-bg.jpg');?v=1797505878">
+<div class="container text-center">
+<h1 class="header-breadcrumb-section-title">
+<span class="Page_name">Page Name</span>
+</h1>
+<p class="header-breadcrumb-section-breadcrumb">
+<a href="index.html">Home</a> &gt;
+
+            <span class="Page_name">Page Name</span>
+</p>
+</div>
+</section>
+<script>
+
+
+
+(function ($) {
+
+    $(function () {
+
+
+
+        var $header = $('header.header-57');
+
+        var $toggle = $header.find('.header-57-toggle');
+
+        var $menu = $header.find('#dynamic-header');
+
+
+
+        if (!$header.length) return;
+
+
+
+        function updateMenuPosition() {
+
+            if (window.innerWidth <= 767) {
+
+                var bottom = $header[0].getBoundingClientRect().bottom;
+
+
+
+                document.documentElement.style.setProperty(
+
+                    '--header-57-menu-top',
+
+                    Math.max(0, bottom) + 'px'
+
+                );
+
+            }
+
+        }
+
+
+
+        function openMenu() {
+
+            updateMenuPosition();
+
+            $menu.addClass('in');
+
+            $toggle.removeClass('collapsed').attr('aria-expanded', 'true');
+
+        }
+
+
+
+        function closeMenu() {
+
+            $menu.removeClass('in');
+
+            $toggle.addClass('collapsed').attr('aria-expanded', 'false');
+
+        }
+
+
+
+        $toggle.off('click.header57').on('click.header57', function (e) {
+
+            e.preventDefault();
+
+            e.stopPropagation();
+
+
+
+            if ($menu.hasClass('in')) {
+
+                closeMenu();
+
+            } else {
+
+                openMenu();
+
+            }
+
+        });
+
+
+
+        $menu.find('a').off('click.header57').on('click.header57', function () {
+
+            if (window.innerWidth <= 767) closeMenu();
+
+        });
+
+
+
+        $(document).off('click.header57').on('click.header57', function (e) {
+
+            if (
+
+                window.innerWidth <= 767 &&
+
+                !$(e.target).closest('#nav').length
+
+            ) {
+
+                closeMenu();
+
+            }
+
+        });
+
+
+
+        $(document).off('keydown.header57').on('keydown.header57', function (e) {
+
+            if (e.key === 'Escape') closeMenu();
+
+        });
+
+
+
+        function updateSticky() {
+
+            $header.toggleClass('sticky-active', $(window).scrollTop() > 50);
+
+        }
+
+
+
+        $(window).off('.header57').on('scroll.header57 resize.header57', function () {
+
+            updateSticky();
+
+            updateMenuPosition();
+
+
+
+            if (window.innerWidth > 767) closeMenu();
+
+        });
+
+
+
+        updateSticky();
+
+        updateMenuPosition();
+
+
+
+    });
+
+})(jQuery);
+
+
+
+
+
+/* =========================================
+
+   GSAP ANIMATIONS - OPTIONAL
+
+========================================= */
+
+
+
+(function () {
+
+
+
+    if (typeof gsap === 'undefined') return;
+
+
+
+    var badge = document.querySelector('.hero-badge');
+
+    var title = document.querySelector('.hero-title');
+
+    var description = document.querySelector('.hero-description');
+
+    var button = document.querySelector('.hero-btn');
+
+    var infoBoxes = document.querySelectorAll('.hero-info-box');
+
+    var heroContent = document.querySelector('.hero-content');
+
+    var heroBackground = document.querySelector('.hero-bg');
+
+    var infoBar = document.querySelector('.hero-info-bar');
+
+
+
+    if (!heroContent) return;
+
+
+
+    var tl = gsap.timeline();
+
+
+
+    if (badge) {
+
+        tl.from(badge, {
+
+            opacity: 0,
+
+            y: 30,
+
+            duration: .7
+
+        });
+
+    }
+
+
+
+    if (title) {
+
+        tl.from(title, {
+
+            opacity: 0,
+
+            y: 50,
+
+            duration: .8,
+
+            ease: 'power3.out'
+
+        }, '-=.3');
+
+    }
+
+
+
+    if (description) {
+
+        tl.from(description, {
+
+            opacity: 0,
+
+            y: 30,
+
+            duration: .7
+
+        }, '-=.3');
+
+    }
+
+
+
+    if (button) {
+
+        tl.from(button, {
+
+            opacity: 0,
+
+            y: 25,
+
+            duration: .6
+
+        }, '-=.3');
+
+    }
+
+
+
+    if (infoBoxes.length) {
+
+        tl.from(infoBoxes, {
+
+            opacity: 0,
+
+            y: 40,
+
+            stagger: .12,
+
+            duration: .6
+
+        }, '-=.3');
+
+    }
+
+
+
+    if (typeof ScrollTrigger !== 'undefined') {
+
+
+
+        gsap.registerPlugin(ScrollTrigger);
+
+
+
+        if (heroBackground) {
+
+            gsap.to(heroBackground, {
+
+                scale: 1.08,
+
+                scrollTrigger: {
+
+                    trigger: '.main-header-section',
+
+                    start: 'top top',
+
+                    end: 'bottom top',
+
+                    scrub: 1
+
+                }
+
+            });
+
+        }
+
+
+
+        gsap.to(heroContent, {
+
+            y: -80,
+
+            scrollTrigger: {
+
+                trigger: '.main-header-section',
+
+                start: 'top top',
+
+                end: 'bottom top',
+
+                scrub: 1
+
+            }
+
+        });
+
+
+
+        if (infoBar) {
+
+            gsap.to(infoBar, {
+
+                y: -50,
+
+                scrollTrigger: {
+
+                    trigger: '.main-header-section',
+
+                    start: 'top top',
+
+                    end: 'bottom top',
+
+                    scrub: 1
+
+                }
+
+            });
+
+        }
+
+    }
+
+
+
+    if (badge) {
+
+        gsap.to(badge, {
+
+            y: -10,
+
+            repeat: -1,
+
+            yoyo: true,
+
+            duration: 2,
+
+            ease: 'sine.inOut'
+
+        });
+
+    }
+
+
+
+})();
+
+
+
+</script>
